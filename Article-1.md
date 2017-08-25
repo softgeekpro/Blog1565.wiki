@@ -1,6 +1,6 @@
 # The No 1 Reason Muslim Women Insist on Wearing Hijab
 
- 
+ ![](https://cdn.pixabay.com/photo/2017/06/17/10/14/model-2411744_960_720.jpg)
 
 ## These days, a tiny piece of fabric has managed to trigger quite a stir. The hijab that Muslim women wear as per their Islamic belief is making headlines across the globe.
 
